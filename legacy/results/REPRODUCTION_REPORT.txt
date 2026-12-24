@@ -1,0 +1,72 @@
+======================================================================
+Table VI-style: AVF diagnostic thresholds (frozen after calibration)
+======================================================================
+Assump. Rule                                         Value
+A1      Entropy > tau with broad PRS                 3.5
+A1-gate AVF-HF regulation activation (H > .)         4.0
+A2      JSD > tau_A2                                 0.3
+A3      Drift stat > Dataset-I 90th pct              0.131
+
+k* = 4, clustering branch = hdbscan, observations = 45,635
+
+======================================================================
+Table VII/XII-style: AVF-HF per-actor clustering outcome (this run)
+======================================================================
+Threat_Actor   IPs  Purity  Entropy  Silhouette  Clusters
+    bitsight  1254  0.5542   1.3343      0.0864         8
+      censys  7129  0.8081   0.7433     -0.2605         8
+cortexxpanse 18411  0.3743   1.6247      0.3831         8
+  criminalip   276  0.6920   0.9119      0.0101         7
+   drift_net  5767  0.5381   1.2634      0.1367         8
+       mirai   711  0.9156   0.3830     -0.5377         6
+      onyphe   630  0.4349   1.4629      0.5147         8
+shadowserver 10388  0.4566   1.2749      0.4499         7
+      shodan   832  0.7380   1.0151     -0.2221         8
+  stretchoid   237  0.8481   0.5368     -0.0688         5
+
+Global metrics (AVF-HF, this run):
+{
+  "silhouette": 0.22620832618736106,
+  "dbi": 3.323368523272971,
+  "n_clusters": 8,
+  "entropy": 1.4520089078924012,
+  "ami": 0.0916958303349992,
+  "ari": -0.0023201309596813566,
+  "purity": 0.4086118111098937
+}
+
+======================================================================
+Table XI-style: i-DarkVec baseline per-actor clustering outcome (this run)
+======================================================================
+Threat_Actor  IPs  Purity  Entropy  Silhouette  Clusters
+    bitsight  103  0.5049   0.7409      0.1905         3
+      censys  523  0.4187   1.2999      0.5420         4
+cortexxpanse 1971  0.6261   0.8875      0.3509         4
+  criminalip   30  0.8000   0.6277     -0.0908         3
+   drift_net  502  0.4920   0.7771      0.4495         3
+       mirai  240  0.9417   0.2604      0.9247         3
+      onyphe   74  0.6081   0.6696      0.0864         2
+shadowserver  753  0.7371   0.6784     -0.1588         3
+      shodan   39  0.7436   0.5693     -0.0848         2
+  stretchoid  167  0.7844   0.5212      0.4776         2
+
+Global metrics (i-DarkVec, this run):
+{
+  "silhouette": 0.32978731393814087,
+  "dbi": 1.3364744275541751,
+  "n_clusters": 9,
+  "entropy": 1.8869279099672456,
+  "ami": 0.5919856110039162,
+  "ari": 0.4552280613107765,
+  "purity": 0.7853248523398455,
+  "k_star": 5,
+  "branch": "hdbscan",
+  "elapsed_seconds": 119.8
+}
+
+NOTE: these tables are produced by re-executing the released code on the
+released sanitized sample. Because this sample is a subset/sanitized view
+of the full operational Dataset I (see data/sample/README.md), exact values
+will not be numerically identical to the tables reported in the paper; they
+are provided to demonstrate that the pipeline runs end-to-end and produces
+real (non-fabricated) cluster assignments and diagnostics from real data.

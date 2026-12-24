@@ -1,0 +1,129 @@
+{
+  "method": "scripts/fixed_backbone_reference.py (current AVF-HF)",
+  "data": "data/sample/sample_data_asiaccs_sanitized.csv",
+  "records": 288462,
+  "sources": 4402,
+  "calibration_before": "2024-04-24",
+  "calibration_records": 61969,
+  "evaluation_cohort_sources": 3966,
+  "evaluation_records": 224476,
+  "calibration_source_days": 18263,
+  "evaluation_source_days": 27184,
+  "thresholds": {
+    "component_bounds_q50_q90": {
+      "entropy": [
+        -1.8022620077315526e-13,
+        0.029338697551108402
+      ],
+      "port_range_spread": [
+        0.0,
+        0.028566849462894273
+      ],
+      "inverse_top_concentration": [
+        0.0,
+        0.09523148089647293
+      ],
+      "jsd": [
+        0.0,
+        0.6931471824645996
+      ],
+      "jaccard_instability": [
+        0.0,
+        1.0
+      ],
+      "cosine_drift": [
+        0.0,
+        1.0
+      ],
+      "drift_variance": [
+        0.0,
+        0.3333333333333335
+      ],
+      "burst_cv": [
+        0.0,
+        0.15881234030454985
+      ]
+    },
+    "A3_aggregate": 0.6666666666653333
+  },
+  "per_seed": {
+    "11": {
+      "K": 5,
+      "device": "cuda",
+      "sources_clustered": 3966,
+      "A3_activation_rate": 0.4599092284417549,
+      "seconds": 40.2
+    },
+    "17": {
+      "K": 5,
+      "device": "cuda",
+      "sources_clustered": 3966,
+      "A3_activation_rate": 0.4599092284417549,
+      "seconds": 35.2
+    },
+    "23": {
+      "K": 7,
+      "device": "cuda",
+      "sources_clustered": 3966,
+      "A3_activation_rate": 0.4599092284417549,
+      "seconds": 35.4
+    },
+    "29": {
+      "K": 5,
+      "device": "cuda",
+      "sources_clustered": 3966,
+      "A3_activation_rate": 0.4599092284417549,
+      "seconds": 34.1
+    },
+    "31": {
+      "K": 6,
+      "device": "cuda",
+      "sources_clustered": 3966,
+      "A3_activation_rate": 0.4599092284417549,
+      "seconds": 36.9
+    }
+  },
+  "config": {
+    "csv_candidates": [
+      "sample_data_asiaccs.csv",
+      "/mnt/data/sample_data_asiaccs.csv",
+      "C:\\saurabh\\devlopment\\Threat_actor\\darkvec-idarkvec\\sample_data_asiaccs.csv"
+    ],
+    "output_dir": "baseline_preprocessing_controls_outputs",
+    "calibration_fraction": 0.6,
+    "min_connections_per_ip": 5,
+    "min_active_days_eval": 2,
+    "label_min_dominance": 0.8,
+    "top_ports": 256,
+    "port_latent_dim": 32,
+    "encoder_kind": "autoencoder",
+    "encoder_hidden_dim": 96,
+    "encoder_latent_dim": 32,
+    "encoder_epochs": 50,
+    "encoder_batch_size": 512,
+    "encoder_lr": 0.001,
+    "h1_entropy_quantile": 0.9,
+    "h3_jsd_quantile": 0.9,
+    "h2_ewma_alpha": 0.3,
+    "a1_sharpen_strength": 1.5,
+    "a2_smoothing_strength": 0.7,
+    "a2_min_alpha": 0.25,
+    "a3_aggregate_quantile": 0.9,
+    "a3_persistence_windows": 2,
+    "a3_min_recent_windows": 2,
+    "simple_svd_dim": 32,
+    "k_min": 2,
+    "k_max": 12,
+    "silhouette_sample_size": 5000,
+    "k_selection_n_init": 10,
+    "final_kmeans_n_init": 20,
+    "seeds": [
+      11,
+      17,
+      23,
+      29,
+      31
+    ]
+  },
+  "elapsed_seconds": 219.3
+}

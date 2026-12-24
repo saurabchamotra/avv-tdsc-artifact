@@ -1,0 +1,23 @@
+{
+  "data": "data/sample/sample_data_asiaccs_sanitized.csv",
+  "calibration_end": "2024-04-23",
+  "n_records": 288462,
+  "n_ips": 4402,
+  "n_observations": 45635,
+  "top_k_ports": 50,
+  "psse_dim": 32,
+  "latent_dim": 16,
+  "ae_epochs": 150,
+  "seed": 17,
+  "thresholds": {
+    "a1_entropy": 3.5,
+    "a1_entropy_gate": 4.0,
+    "a1_prs_broad": 0.0,
+    "a2_jsd": 0.3,
+    "a3_percentile": 90.0,
+    "a3_stat": 0.13103264015913146
+  },
+  "k_star": 4,
+  "branch": "hdbscan",
+  "elapsed_seconds": 795.8
+}

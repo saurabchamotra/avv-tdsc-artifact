@@ -1,0 +1,11 @@
+Threat_Actor,IPs,Purity,Entropy,Silhouette,Clusters
+bitsight,103,0.5049,0.7409,0.1905,3
+censys,523,0.4187,1.2999,0.542,4
+cortexxpanse,1971,0.6261,0.8875,0.3509,4
+criminalip,30,0.8,0.6277,-0.0908,3
+drift_net,502,0.492,0.7771,0.4495,3
+mirai,240,0.9417,0.2604,0.9247,3
+onyphe,74,0.6081,0.6696,0.0864,2
+shadowserver,753,0.7371,0.6784,-0.1588,3
+shodan,39,0.7436,0.5693,-0.0848,2
+stretchoid,167,0.7844,0.5212,0.4776,2
