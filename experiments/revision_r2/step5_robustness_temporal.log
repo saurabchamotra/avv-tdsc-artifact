@@ -1,0 +1,6 @@
+                           seed    k       n    Sil    AMI    ARI
+period      method                                               
+calibration AVF-HF         22.2  5.2  1475.0  0.399  0.327  0.269
+            no regulation  22.2  5.2  1475.0  0.433  0.325  0.253
+later       AVF-HF         22.2  5.2  3966.0  0.633  0.305  0.395
+            no regulation  22.2  5.2  3966.0  0.529  0.318  0.365

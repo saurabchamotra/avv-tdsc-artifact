@@ -2,7 +2,7 @@
 
 This folder holds an earlier AVF / AVF-HF pipeline. Its thresholds are fixed (`src/assumptions/thresholds.py`), and
 it clusters per (day, source) observation. **The paper does not use this code.** The paper's method is
-`scripts/fixed_backbone_reference.py`, which `experiments/revision_r2/run_all.py` runs (once the revision package is added).
+`scripts/fixed_backbone_reference.py`, which `experiments/revision_r2/run_all.py` runs.
 
 It is kept only so that earlier outputs can be traced.
 

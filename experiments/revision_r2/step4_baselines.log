@@ -1,0 +1,10 @@
+
+== TF-IDF+SVD Sil/AMI/ARI/Pur [0.6   0.356 0.414 0.687] negatives 555 by actor {'shadowserver': 492, 'cortexxpanse': 27, 'censys': 11, 'bitsight': 7, 'onyphe': 7, 'mirai': 6, 'shodan': 2, 'criminalip': 2, 'drift_net': 1}
+ single AUROC {'entropy': 0.792, 'jsd': 0.687, 'A1': 0.691, 'A2': 0.671, 'A3': 0.493, 'AVS': 0.638}
+ ent+jsd+AVF vs ent+jsd 0.888 vs 0.828: +0.060 [+0.050,+0.070]
+ + activity both sides  0.948 vs 0.946: +0.002 [-0.000,+0.004]
+
+== Bag-of-Ports Sil/AMI/ARI/Pur [0.641 0.295 0.3   0.653] negatives 104 by actor {'shadowserver': 50, 'cortexxpanse': 48, 'bitsight': 3, 'shodan': 1, 'mirai': 1, 'censys': 1}
+ single AUROC {'entropy': 0.718, 'jsd': 0.628, 'A1': 0.6, 'A2': 0.616, 'A3': 0.514, 'AVS': 0.571}
+ ent+jsd+AVF vs ent+jsd 0.853 vs 0.837: +0.015 [+0.004,+0.027]
+ + activity both sides  0.859 vs 0.856: +0.002 [-0.005,+0.011]

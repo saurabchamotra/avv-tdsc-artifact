@@ -1,0 +1,12 @@
+bitsight
+cortexxpanse
+drift_net
+onyphe
+shodan
+                                n  seed    k    tau  actor_Sil  actor_neg  actor_DCS    Sil    AMI    ARI
+held_out     actor                                                                                       
+bitsight     bitsight        68.0  22.2  5.0  0.667      0.278      0.221      0.350  0.628  0.303  0.396
+cortexxpanse cortexxpanse  1971.0  22.2  6.4  0.667      0.794      0.030      0.910  0.635  0.274  0.312
+drift_net    drift_net      485.0  22.2  4.2  0.667      0.639      0.036      0.522  0.620  0.291  0.385
+onyphe       onyphe          69.0  22.2  5.8  0.667      0.370      0.212      0.391  0.637  0.303  0.388
+shodan       shodan          35.0  22.2  5.2  0.667      0.435      0.211      0.549  0.587  0.294  0.365

@@ -1,0 +1,54 @@
+eligible windows 23218
+IPs with missing 0
+
+== Backbone | neg Sil positives 125 0.0315
+ single AUROC {'entropy': 0.671, 'jsd': 0.656, 'A1': 0.609, 'A2': 0.655, 'A3': 0.477, 'AVS': 0.603}
+ CV AUROC    {'entropy': 0.659, 'entropy+JSD': 0.663, 'A1-A3': 0.714, 'entropy+A1-A3': 0.714, 'entropy+JSD+A1-A3': 0.743}
+  entropy+A1-A3 vs entropy: +0.055 [+0.016,+0.095]
+  entropy+A1-A3 vs entropy+JSD: +0.051 [+0.014,+0.089]
+  entropy+JSD+A1-A3 vs entropy+JSD: +0.080 [+0.042,+0.118]
+
+== i-DarkVec KMeans | neg Sil positives 35 0.0088
+ single AUROC {'entropy': 0.517, 'jsd': 0.639, 'A1': 0.391, 'A2': 0.636, 'A3': 0.474, 'AVS': 0.506}
+ CV AUROC    {'entropy': 0.26, 'entropy+JSD': 0.606, 'A1-A3': 0.751, 'entropy+A1-A3': 0.738, 'entropy+JSD+A1-A3': 0.735}
+  entropy+A1-A3 vs entropy: +0.478 [+0.384,+0.571]
+  entropy+A1-A3 vs entropy+JSD: +0.132 [+0.037,+0.219]
+  entropy+JSD+A1-A3 vs entropy+JSD: +0.129 [+0.038,+0.216]
+
+== i-DarkVec Louvain | neg Sil positives 3720 0.938
+ single AUROC {'entropy': 0.637, 'jsd': 0.565, 'A1': 0.767, 'A2': 0.572, 'A3': 0.63, 'AVS': 0.68}
+ CV AUROC    {'entropy': 0.614, 'entropy+JSD': 0.615, 'A1-A3': 0.784, 'entropy+A1-A3': 0.801, 'entropy+JSD+A1-A3': 0.805}
+  entropy+A1-A3 vs entropy: +0.187 [+0.160,+0.212]
+  entropy+A1-A3 vs entropy+JSD: +0.186 [+0.157,+0.213]
+  entropy+JSD+A1-A3 vs entropy+JSD: +0.190 [+0.162,+0.217]
+
+== i-DarkVec KMeans | actor mismatch positives 738 0.1861
+ single AUROC {'entropy': 0.316, 'jsd': 0.391, 'A1': 0.27, 'A2': 0.395, 'A3': 0.331, 'AVS': 0.301}
+ CV AUROC    {'entropy': 0.673, 'entropy+JSD': 0.694, 'A1-A3': 0.759, 'entropy+A1-A3': 0.794, 'entropy+JSD+A1-A3': 0.803}
+  entropy+A1-A3 vs entropy: +0.121 [+0.105,+0.138]
+  entropy+A1-A3 vs entropy+JSD: +0.100 [+0.084,+0.117]
+  entropy+JSD+A1-A3 vs entropy+JSD: +0.109 [+0.092,+0.127]
+
+== i-DarkVec Louvain | actor mismatch positives 401 0.1011
+ single AUROC {'entropy': 0.38, 'jsd': 0.391, 'A1': 0.379, 'A2': 0.395, 'A3': 0.347, 'AVS': 0.345}
+ CV AUROC    {'entropy': 0.615, 'entropy+JSD': 0.652, 'A1-A3': 0.684, 'entropy+A1-A3': 0.729, 'entropy+JSD+A1-A3': 0.729}
+  entropy+A1-A3 vs entropy: +0.115 [+0.090,+0.139]
+  entropy+A1-A3 vs entropy+JSD: +0.078 [+0.054,+0.103]
+  entropy+JSD+A1-A3 vs entropy+JSD: +0.077 [+0.053,+0.102]
+
+Spearman with mean Silhouette, and partial Spearman given entropy
+Backbone {'entropy': np.float64(-0.604), 'jsd': np.float64(-0.472), 'A1': np.float64(-0.248), 'A2': np.float64(-0.472), 'A3': np.float64(0.01), 'AVS': np.float64(-0.31)} | partial {'jsd': np.float64(-0.266), 'A1': np.float64(0.569), 'A2': np.float64(-0.225), 'A3': np.float64(0.117), 'AVS': np.float64(0.161)}
+i-DarkVec KMeans {'entropy': np.float64(-0.273), 'jsd': np.float64(-0.14), 'A1': np.float64(-0.089), 'A2': np.float64(-0.19), 'A3': np.float64(0.131), 'AVS': np.float64(-0.117)} | partial {'jsd': np.float64(-0.013), 'A1': np.float64(0.255), 'A2': np.float64(-0.055), 'A3': np.float64(0.176), 'AVS': np.float64(0.092)}
+i-DarkVec Louvain {'entropy': np.float64(-0.196), 'jsd': np.float64(-0.095), 'A1': np.float64(-0.248), 'A2': np.float64(-0.102), 'A3': np.float64(-0.04), 'AVS': np.float64(-0.156)} | partial {'jsd': np.float64(-0.003), 'A1': np.float64(-0.156), 'A2': np.float64(0.002), 'A3': np.float64(-0.014), 'AVS': np.float64(-0.033)}
+         entropy   jsd    A1    A2    A3   AVS
+entropy     1.00  0.47  0.83  0.53  0.14  0.67
+jsd         0.47  1.00  0.26  0.99  0.74  0.81
+A1          0.83  0.26  1.00  0.35  0.17  0.70
+A2          0.53  0.99  0.35  1.00  0.72  0.86
+A3          0.14  0.74  0.17  0.72  1.00  0.73
+AVS         0.67  0.81  0.70  0.86  0.73  1.00
+
+Within-actor mean Spearman (actors n>=28)
+Backbone {'entropy': np.float64(-0.19), 'jsd': np.float64(-0.357), 'A1': np.float64(-0.13), 'A2': np.float64(-0.329), 'A3': np.float64(-0.232), 'AVS': np.float64(-0.191)}
+i-DarkVec KMeans {'entropy': np.float64(-0.35), 'jsd': np.float64(-0.29), 'A1': np.float64(-0.24), 'A2': np.float64(-0.308), 'A3': np.float64(-0.221), 'AVS': np.float64(-0.365)}
+i-DarkVec Louvain {'entropy': np.float64(-0.225), 'jsd': np.float64(-0.114), 'A1': np.float64(-0.248), 'A2': np.float64(-0.14), 'A3': np.float64(-0.112), 'AVS': np.float64(-0.201)}

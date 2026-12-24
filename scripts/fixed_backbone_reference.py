@@ -295,6 +295,9 @@ def chronological_split(df: pd.DataFrame, fraction: float):
 
 # --- from notebook code cell 3
 EPS = 1e-12
+# Tolerance for A3 scores tied with the threshold. 0 is the exact comparison used for Tables X to XVII of the paper;
+# the scripts in experiments/revision_r2 set it to 1e-6.
+A3_TOLERANCE = 0.0
 
 
 # --- from notebook code cell 3
@@ -692,7 +695,7 @@ def persistent_change_episode_starts(
     observations. Overlapping rolling windows are collapsed into one episode.
     """
     values = np.asarray(scores, dtype=float)
-    above = np.isfinite(values) & (values >= float(threshold))
+    above = np.isfinite(values) & (values >= float(threshold) - A3_TOLERANCE)
     raw_crossings = np.flatnonzero(above)
 
     persistence = max(1, int(persistence_windows))

@@ -1,0 +1,45 @@
+
+== Backbone | neg Sil
+ coef entropy,A1,A2,A3 [-0.18  0.26  1.2  -1.04]
+ spline  ent+AVF vs ent        0.736 vs 0.681: +0.055 [+0.027,+0.083]
+ spline  ent+jsd+AVF vs ent+jsd 0.756 vs 0.715: +0.041 [+0.017,+0.065]
+ spline  +activity both sides  0.798 vs 0.780: +0.018 [+0.002,+0.033]
+ held-out actor (actor,pos,entropy,entropy+AVF,AVS alone): [('bitsight', 9, 0.639, 0.495, 0.584), ('censys', 13, 0.644, 0.597, 0.617), ('cortexxpanse', 5, 0.709, 0.917, 0.727), ('onyphe', 16, 0.744, 0.728, 0.705), ('shadowserver', 74, 0.456, 0.524, 0.503)]
+  mean [0.638 0.652 0.627]
+ positives by actor {'shadowserver': 74, 'onyphe': 16, 'censys': 13, 'bitsight': 9, 'cortexxpanse': 5, 'shodan': 3, 'criminalip': 2, 'mirai': 2, 'drift_net': 1}
+
+== i-DarkVec KMeans | neg Sil
+ coef entropy,A1,A2,A3 [ 0.18 -0.55  1.16 -0.99]
+ spline  ent+AVF vs ent        0.743 vs 0.450: +0.293 [+0.199,+0.389]
+ spline  ent+jsd+AVF vs ent+jsd 0.758 vs 0.604: +0.154 [+0.091,+0.225]
+ spline  +activity both sides  0.787 vs 0.743: +0.044 [+0.009,+0.086]
+ held-out actor (actor,pos,entropy,entropy+AVF,AVS alone): [('censys', 13, 0.344, 0.585, 0.601), ('drift_net', 7, 0.256, 0.713, 0.269), ('onyphe', 6, 0.274, 0.5, 0.741)]
+  mean [0.291 0.599 0.537]
+ positives by actor {'censys': 13, 'drift_net': 7, 'onyphe': 6, 'bitsight': 3, 'criminalip': 3, 'mirai': 2, 'cortexxpanse': 1}
+
+== i-DarkVec Louvain | neg Sil
+ coef entropy,A1,A2,A3 [-0.95  1.94 -0.37  0.61]
+ spline  ent+AVF vs ent        0.810 vs 0.612: +0.198 [+0.174,+0.219]
+ spline  ent+jsd+AVF vs ent+jsd 0.811 vs 0.655: +0.156 [+0.131,+0.181]
+ spline  +activity both sides  0.838 vs 0.766: +0.072 [+0.052,+0.091]
+ held-out actor (actor,pos,entropy,entropy+AVF,AVS alone): [('bitsight', 63, 0.81, 0.846, 0.848), ('censys', 412, 0.695, 0.782, 0.616), ('cortexxpanse', 1956, 0.399, 0.534, 0.557), ('criminalip', 21, 0.323, 0.401, 0.694), ('drift_net', 430, 0.734, 0.77, 0.73), ('mirai', 42, 0.607, 0.525, 0.524), ('shadowserver', 715, 0.636, 0.651, 0.676), ('shodan', 16, 0.641, 0.605, 0.602)]
+  mean [0.606 0.639 0.656]
+ positives by actor {'cortexxpanse': 1956, 'shadowserver': 715, 'drift_net': 430, 'censys': 412, 'onyphe': 65, 'bitsight': 63, 'mirai': 42, 'criminalip': 21, 'shodan': 16}
+
+== i-DarkVec KMeans | actor mismatch
+ coef entropy,A1,A2,A3 [-1.43 -0.08  1.03 -1.31]
+ spline  ent+AVF vs ent        0.843 vs 0.676: +0.167 [+0.152,+0.183]
+ spline  ent+jsd+AVF vs ent+jsd 0.844 vs 0.740: +0.104 [+0.088,+0.118]
+ spline  +activity both sides  0.928 vs 0.889: +0.039 [+0.031,+0.049]
+ held-out actor (actor,pos,entropy,entropy+AVF,AVS alone): [('censys', 138, 0.779, 0.426, 0.147), ('cortexxpanse', 28, 0.563, 0.533, 0.448), ('drift_net', 283, 0.924, 0.656, 0.19), ('shadowserver', 11, 0.988, 0.891, 0.095)]
+  mean [0.814 0.626 0.22 ]
+ positives by actor {'drift_net': 283, 'censys': 138, 'mirai': 74, 'onyphe': 69, 'bitsight': 68, 'shodan': 35, 'cortexxpanse': 28, 'criminalip': 28, 'shadowserver': 11, 'stretchoid': 4}
+
+== i-DarkVec Louvain | actor mismatch
+ coef entropy,A1,A2,A3 [-1.38  0.4   0.7  -0.95]
+ spline  ent+AVF vs ent        0.752 vs 0.623: +0.129 [+0.107,+0.149]
+ spline  ent+jsd+AVF vs ent+jsd 0.752 vs 0.687: +0.065 [+0.045,+0.083]
+ spline  +activity both sides  0.817 vs 0.763: +0.054 [+0.038,+0.070]
+ held-out actor (actor,pos,entropy,entropy+AVF,AVS alone): [('bitsight', 61, 0.18, 0.301, 0.754), ('censys', 156, 0.781, 0.611, 0.213), ('cortexxpanse', 23, 0.468, 0.54, 0.57), ('criminalip', 20, 0.631, 0.4, 0.675), ('drift_net', 42, 0.614, 0.57, 0.37), ('mirai', 16, 0.231, 0.319, 0.794), ('onyphe', 60, 0.231, 0.243, 0.813), ('shadowserver', 10, 0.985, 0.846, 0.067), ('shodan', 13, 0.385, 0.556, 0.556)]
+  mean [0.501 0.487 0.535]
+ positives by actor {'censys': 156, 'bitsight': 61, 'onyphe': 60, 'drift_net': 42, 'cortexxpanse': 23, 'criminalip': 20, 'mirai': 16, 'shodan': 13, 'shadowserver': 10}
